@@ -1,10 +1,14 @@
 <?php
-header("Content-Type: application/json");
+header('Content-Type: application/json');
 
-$name = $_GET['name'] ?? "Guest";
-$name = htmlspecialchars($name);
+$response = [];
 
-echo json_encode([
-    "message" => "Hello, $name!"
-]);
-?>
+// Check karein ki name parameter hai ya nahi
+if (isset($_GET['name']) && !empty($_GET['name'])) {
+    $name = $_GET['name'];
+    $response['message'] = "Hello, " . $name . "! Aapka API sahi kaam kar raha hai.";
+} else {
+    $response['message'] = "Hello! Kripya URL me 'name' parameter pass karein.";
+}
+
+echo json_encode($response);
