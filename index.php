@@ -36,8 +36,8 @@ if (isset($_POST['username']) && !empty($_POST['username'])) {
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Rule: Apni registered email HTML comment me zaroor dalein -->
-    <!-- Email: aapka-email@example.com -->
+    <!-- sunnyraj870931@gmail.com -->
+    
 
     <div class="container">
         <h2>Mini API Testing Frontend</h2>
